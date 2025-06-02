@@ -18,4 +18,6 @@ plugins:
 nav:
   - Introduction:
     - "Introduction": index.md
+
+  
     - "Global Planner": global_planner.md

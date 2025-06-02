@@ -1,8 +1,8 @@
 ## CommonRoad Global Planner
 ![Logo](assets/global_planner_logo.png)Global Planning can greatly benefit motion planning for autonomous driving by guiding them with global information.
-The CommonRoad Global Planner comprises the CommonRoad Route Planner for
+The CommonRoad Global Planner comprises the CommonRoad Route Planner ([documentation](https://cps.pages.gitlab.lrz.de/commonroad-route-planner/)) for
 generating routes and smooth reference paths as well as the
-CommonRoad Velocity Planner, which implements several algorithms for planning velocity profiles.
+CommonRoad Velocity Planner ([documentation](https://gitlab.lrz.de/cps/commonroad/commonroad-velocity-planner)), which implements several algorithms for planning velocity profiles.
 
 
 
