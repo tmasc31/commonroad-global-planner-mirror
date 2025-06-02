@@ -1,5 +1,5 @@
 ## CommonRoad Global Planner
-Global Planning can greatly benefit motion planning for autonomous driving by guiding them with global information.
+![Logo](assets/global_planner_logo.png)Global Planning can greatly benefit motion planning for autonomous driving by guiding them with global information.
 The CommonRoad Global Planner comprises the CommonRoad Route Planner for
 generating routes and smooth reference paths as well as the
 CommonRoad Velocity Planner, which implements several algorithms for planning velocity profiles.
