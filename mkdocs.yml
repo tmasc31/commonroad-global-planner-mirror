@@ -18,6 +18,5 @@ plugins:
 nav:
   - Introduction:
     - "Introduction": index.md
-
-  
     - "Global Planner": global_planner.md
+    - "Smoothing": smoothing.md

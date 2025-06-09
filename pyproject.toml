@@ -13,7 +13,7 @@ classifiers = [
     "Operating System :: POSIX :: Linux",
 ]
 
-requires-python = "^3.9"
+requires-python = ">=3.9, <3.12"
 dynamic = ["dependencies"]
 
 
@@ -25,7 +25,7 @@ packages = [{include = "commonroad_global_planner"}]
 python = ">=3.9,<3.12"
 commonroad-io = ">=2022.2, <2025.0.1"
 commonroad-route-planner = "^2025.0.1"
-commonroad-velocity-planner = "^0.1.1"
+commonroad-velocity-planner = "^1.0.0"
 matplotlib = "<3.9"
 
 
