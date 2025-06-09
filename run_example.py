@@ -11,9 +11,6 @@ from commonroad_velocity_planner.velocity_planner_interface import ImplementedPl
 from commonroad_global_planner.global_planner import GlobalPlanner
 from commonroad_global_planner.utils.visualization import visualize_global_trajectory
 
-class asdf:
-    def __init__(self, planning_problem):
-        self.planning_problem = planning_problem
 
 def main(
     path_to_xml: str,
