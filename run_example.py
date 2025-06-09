@@ -5,14 +5,12 @@ import os
 # commonroad
 from commonroad.common.file_reader import CommonRoadFileReader
 from commonroad_velocity_planner.global_trajectory import GlobalTrajectory
+from commonroad_velocity_planner.velocity_planner_interface import ImplementedPlanners
 
 # own code base
 from commonroad_global_planner.global_planner import GlobalPlanner
 from commonroad_global_planner.utils.visualization import visualize_global_trajectory
 
-class asdf:
-    def __init__(self, planning_problem):
-        self.planning_problem = planning_problem
 
 def main(
     path_to_xml: str,
@@ -31,7 +29,11 @@ def main(
     )
 
     t_0 = time.perf_counter()
-    global_trajectory: GlobalTrajectory = global_planner.plan_global_trajectory()
+    global_trajectory: GlobalTrajectory = global_planner.plan_global_trajectory(
+        use_regulatory_stop_elements=True,
+        velocity_planner=ImplementedPlanners.QPPlanner,
+        regulatory_elements_time_step=500
+    )
     print(f"global planning took {time.perf_counter() -t_0}")
 
     if not test:
@@ -53,7 +55,9 @@ def main(
 
 if __name__ == "__main__":
     scenarios = "/home/tmasc/projects/cr-global-planner/commonroad-global-planner/scenarios"
-    output_dir_path: str = "/home/tmasc/projects/global/commonroad-global-planner/output"
+    output_dir_path: str = "/home/tmasc/projects/cr-global-planner/commonroad-global-planner/output"
     for xml in sorted(os.listdir(scenarios)):
+        if "light_test" not in xml:
+            continue
         _xml = scenarios + "/" + xml
-        main(path_to_xml=_xml, save_img=False, test=False, output_dir_path=output_dir_path)
+        main(path_to_xml=_xml, save_img=True, test=False, output_dir_path=output_dir_path)
